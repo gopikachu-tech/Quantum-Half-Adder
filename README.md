@@ -121,4 +121,4 @@ The simulation results, circuit diagram, and histogram are available in the `res
 
 ## Author
 
-**Gopika**  
+**gopika D**  
