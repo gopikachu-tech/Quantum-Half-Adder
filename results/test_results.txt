@@ -1,0 +1,7 @@
+QUANTUM HALF-ADDER RESULTS
+==========================
+Input A: 1
+Input B: 1
+Expected Sum: 0
+Expected Carry: 1
+Measurement Counts: {'10': 1024}
